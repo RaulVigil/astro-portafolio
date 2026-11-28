@@ -4,7 +4,7 @@ description: "Astro falla con EnvInvalidVariables al construir la imagen aunque 
 slug: astro-env-is-missing-docker-build
 pubDate: 2026-11-28
 tags: [astro, docker, seguridad]
-draft: true # programado
+draft: false
 ---
 
 `pnpm build` funciona en tu equipo. Dentro del `docker build`, Astro se detiene así, aunque la variable esté configurada en la plataforma de despliegue:

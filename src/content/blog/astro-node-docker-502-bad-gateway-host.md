@@ -4,7 +4,7 @@ description: "El contenedor de Astro arranca, el log dice listening y el proxy r
 slug: astro-node-docker-502-bad-gateway-host
 pubDate: 2026-11-29
 tags: [astro, docker, node]
-draft: true # programado
+draft: false
 ---
 
 El contenedor está en verde y el log de Astro dice:

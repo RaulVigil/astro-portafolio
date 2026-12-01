@@ -4,7 +4,7 @@ description: "siteverify devuelve invalid-input-response aunque falle el secreto
 slug: recaptcha-siteverify-invalid-input-response
 pubDate: 2026-11-30
 tags: [seguridad, http, node]
-draft: true # programado
+draft: false
 ---
 
 Tu endpoint llama a `https://www.google.com/recaptcha/api/siteverify` y recibe esto, con HTTP 200:

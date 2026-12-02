@@ -4,7 +4,7 @@ description: "El build de Vite o Astro funciona en Windows y falla dentro de la 
 slug: cannot-find-module-rollup-linux-x64-gnu-docker
 pubDate: 2026-12-01
 tags: [docker, vite, npm]
-draft: true # programado
+draft: false
 ---
 
 El build funciona en tu equipo, pero dentro de `docker build` Vite (o Astro, que usa Vite) se detiene con:

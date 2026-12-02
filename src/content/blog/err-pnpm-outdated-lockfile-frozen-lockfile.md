@@ -4,7 +4,7 @@ description: "pnpm install --frozen-lockfile falla en Docker o en CI porque pack
 slug: err-pnpm-outdated-lockfile-frozen-lockfile
 pubDate: 2026-12-02
 tags: [pnpm, docker, node]
-draft: true # programado
+draft: false
 ---
 
 En tu equipo `pnpm install` termina bien, pero el build de Docker o el pipeline de CI se detiene en la instalación:

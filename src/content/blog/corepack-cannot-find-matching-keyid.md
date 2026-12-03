@@ -4,7 +4,7 @@ description: "corepack enable y luego pnpm falla con Cannot find matching keyid 
 slug: corepack-cannot-find-matching-keyid
 pubDate: 2026-12-03
 tags: [pnpm, docker, node]
-draft: true # programado
+draft: false
 ---
 
 El `Dockerfile` ejecuta `corepack enable` y la primera llamada a `pnpm` se detiene con:

@@ -48,23 +48,80 @@ export const navItems = [
   { label: "Blog", href: "/blog/" },
 ];
 
-export const skills = {
-  frontend: [
-    "React", "Astro", "Angular", "TypeScript", "JavaScript", "Tailwind CSS", "HTML5 & CSS3"
-  ],
-  backend: [
-    "Node.js", "PHP", "Laravel", "CodeIgniter", "RESTful APIs"
-  ],
-  databases: [
-    "PostgreSQL", "MySQL", "MongoDB", "Firebase"
-  ],
-  tools: [
-    "Git", "Docker", "VS Code", "Figma", "Performance Optimization"
-  ],
-  ecommerce_cms: [
-    "WordPress", "WooCommerce", "Shopify", "Elementor", "ACF PRO"
-  ]
-};
+// Stack Tecnológico: cada grupo es una tarjeta (Skills.jsx). Solo tecnologías respaldadas
+// por un proyecto o por la experiencia. `icon` es un nombre de Material Symbols.
+export const skills = [
+  {
+    title: "Frontend",
+    icon: "web",
+    items: [
+      { name: "React", icon: "javascript" },
+      { name: "Next.js", icon: "bolt" },
+      { name: "Astro", icon: "rocket_launch" },
+      { name: "Angular", icon: "change_history" },
+      { name: "TypeScript", icon: "code" },
+      { name: "Tailwind CSS", icon: "css" },
+    ],
+  },
+  {
+    title: "Backend & APIs",
+    icon: "dns",
+    items: [
+      { name: "PHP", icon: "php" },
+      { name: "CodeIgniter 4", icon: "local_fire_department" },
+      { name: "Laravel", icon: "deployed_code" },
+      { name: "Node.js", icon: "terminal" },
+      { name: "REST APIs", icon: "api" },
+      { name: "JWT / OAuth", icon: "security" },
+    ],
+  },
+  {
+    title: "Bases de datos",
+    icon: "database",
+    items: [
+      { name: "MySQL", icon: "database" },
+      { name: "PostgreSQL", icon: "storage" },
+      { name: "Supabase", icon: "cloud_done" },
+      { name: "Prisma ORM", icon: "schema" },
+      { name: "MongoDB", icon: "data_usage" },
+      { name: "Firebase", icon: "cloud" },
+    ],
+  },
+  {
+    title: "DevOps & Cloud",
+    icon: "cloud",
+    items: [
+      { name: "Docker", icon: "inventory_2" },
+      { name: "Dokploy (VPS)", icon: "dns" },
+      { name: "Traefik", icon: "alt_route" },
+      { name: "Cloudflare (DNS, R2)", icon: "cloud" },
+      { name: "Vercel", icon: "public" },
+      { name: "Git / GitHub", icon: "commit" },
+    ],
+  },
+  {
+    title: "Automatización",
+    icon: "autorenew",
+    items: [
+      { name: "GitHub Actions", icon: "play_circle" },
+      { name: "Tareas cron", icon: "schedule" },
+      { name: "Respaldos automáticos", icon: "backup" },
+      { name: "Resend (correo)", icon: "mail" },
+      { name: "Python", icon: "code_blocks" },
+    ],
+  },
+  {
+    title: "CMS & E-commerce",
+    icon: "shopping_bag",
+    items: [
+      { name: "WordPress", icon: "web" },
+      { name: "WooCommerce", icon: "shopping_cart" },
+      { name: "Shopify", icon: "storefront" },
+      { name: "Elementor", icon: "dashboard_customize" },
+      { name: "ACF PRO", icon: "tune" },
+    ],
+  },
+];
 
 export const projects = [
   {

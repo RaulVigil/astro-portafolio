@@ -2,6 +2,7 @@ import { Github, Linkedin, Mail } from 'lucide-react';
 import jaxWebsite from './assets/projects/jax-website.png';
 import kanbanDev from './assets/projects/kanban-dev.png';
 import esOferta from './assets/projects/es-oferta-de-verdad.png';
+import colitasDeAmor from './assets/projects/colitas-de-amor.png';
 
 export const siteConfig = {
   title: "Raúl Vigil | Desarrollador Web Full Stack",
@@ -66,6 +67,14 @@ export const skills = {
 };
 
 export const projects = [
+  {
+    title: "Colitas de Amor – Sitio web y panel para un refugio de perros",
+    description: "Sitio del refugio Fundación Santiagueña Colitas de Amor (Santiago de María, Usulután) para dar perros en adopción, conseguir padrinos, donaciones y voluntarios. Astro en modo SSR con islas de React y un panel de administración React dentro del mismo frontend, API REST en CodeIgniter 4 con sesión JWT en cookie HttpOnly, MySQL, avisos por correo con Resend y respaldos mensuales en Cloudflare R2. Dockerizado y desplegado en Dokploy.",
+    tech: ["Astro", "React", "CodeIgniter 4", "MySQL", "Tailwind CSS", "Docker", "Dokploy"],
+    github: "",
+    link: "https://colitasdeamor.raulo.dev/",
+    image: colitasDeAmor.src,
+  },
   {
     title: "Sitio Web Inmobiliaria JAX",
     description: "Sitio web para la constructora Jax Investment plant, enfocado en la construcción de residenciales en El Salvador.",

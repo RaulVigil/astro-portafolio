@@ -4,7 +4,7 @@ description: "El servidor de @astrojs/node choca con un puerto ocupado, registra
 slug: eaddrinuse-astro-node-puerto-en-uso
 pubDate: 2026-12-04
 tags: [astro, node, docker]
-draft: true # programado
+draft: false
 ---
 
 Arrancas el servidor de producción de Astro y, en lugar de la línea `Server listening on`, ves:

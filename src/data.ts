@@ -184,6 +184,12 @@ export const projects = [
 
 export const experience = [
   {
+    company: "Fundación Santiagueña Colitas de Amor",
+    role: "Desarrollador Full Stack (Voluntario)",
+    period: "Noviembre 2026 - Actual",
+    description: "Donación del sitio web y el panel de administración de un refugio de perros en Santiago de María, Usulután: diseño, desarrollo, despliegue y mantenimiento. Astro SSR con React, API REST en CodeIgniter 4 con autenticación JWT en cookie HttpOnly, MySQL, avisos por correo con Resend y respaldos mensuales automáticos en Cloudflare R2, desplegado con Docker en un VPS con Dokploy. El equipo del refugio publica a los perritos desde el panel sin depender de un desarrollador."
+  },
+  {
     company: "Web Informática S.A de C.V",
     role: "Desarrollador Web Full Stack",
     period: "Enero 2023 - Actual",

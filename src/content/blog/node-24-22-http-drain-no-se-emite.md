@@ -4,7 +4,7 @@ description: "Una respuesta HTTP en streaming se queda colgada a mitad en Node 2
 slug: node-24-22-http-drain-no-se-emite
 pubDate: 2026-12-08
 tags: [node, http, streams]
-draft: true # programado
+draft: false
 ---
 
 Un endpoint que exporta un CSV o un NDJSON en streaming deja de responder a mitad de la descarga después de actualizar a Node 24.22. No hay error ni excepción: `res.write()` devuelve `false`, el código espera el evento `'drain'` y ese evento nunca llega.

@@ -4,7 +4,7 @@ description: "Vite 8.1.0 en dev reescribe los métodos llamados import y el nave
 slug: vite-8-1-syntaxerror-unexpected-token-metodo-import
 pubDate: 2026-12-07
 tags: [vite, javascript]
-draft: true # programado
+draft: false
 ---
 
 Después de actualizar a Vite 8.1.0, `vite build` funciona pero `vite dev` deja la página en blanco y la consola del navegador muestra `Uncaught SyntaxError: Unexpected token '('`. El problema aparece si tu código o una dependencia tiene un método llamado `import`.

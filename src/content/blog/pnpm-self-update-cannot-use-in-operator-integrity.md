@@ -4,7 +4,7 @@ description: "pnpm self-update o pnpm/action-setup fallan con Cannot use 'in' op
 slug: pnpm-self-update-cannot-use-in-operator-integrity
 pubDate: 2026-12-09
 tags: [pnpm, node]
-draft: true # programado
+draft: false
 ---
 
 ```text

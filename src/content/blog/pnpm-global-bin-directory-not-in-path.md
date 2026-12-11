@@ -4,7 +4,7 @@ description: "Tras actualizar a pnpm 11, pnpm add -g y pnpm root -g fallan aunqu
 slug: pnpm-global-bin-directory-not-in-path
 pubDate: 2026-12-10
 tags: [pnpm, node, docker]
-draft: true # programado
+draft: false
 ---
 
 ```text

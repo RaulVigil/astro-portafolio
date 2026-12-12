@@ -4,7 +4,7 @@ description: "El proxy de Vite da ECONNREFUSED ::1 o 127.0.0.1 aunque el backend
 slug: vite-proxy-econnrefused-localhost-ipv6
 pubDate: 2026-12-11
 tags: [vite, node, http]
-draft: true # programado
+draft: false
 ---
 
 ```text

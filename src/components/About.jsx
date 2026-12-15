@@ -13,7 +13,7 @@ export default function About({ photo }) {
             <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl -mr-10 -mt-10"></div>
             <img src={photo.src} srcSet={photo.srcSet} sizes={photo.sizes} width={photo.width} height={photo.height} loading="lazy" decoding="async" alt="Raúl Vigil Workspace" className="w-full h-auto rounded-lg mb-6 opacity-80 filter grayscale hover:grayscale-0 transition-all duration-500 border border-border-subtle" />
             <p className="text-body-md font-body-md text-on-surface-variant">
-              Con más de 3 años de experiencia en el desarrollo de software, me especializo en construir arquitecturas escalables y eficientes. Mi enfoque principal radica en la intersección entre interfaces de usuario impecables y backends robustos.
+              Con 3+ años de experiencia construyendo sistemas de negocio de punta a punta en producción, combino interfaces modernas con backends seguros, trazables y fáciles de operar.
             </p>
           </div>
         </div>
@@ -22,17 +22,17 @@ export default function About({ photo }) {
             <div className="border-l-2 border-primary/30 pl-6 py-2 relative">
               <div className="absolute w-3 h-3 rounded-full bg-primary -left-[7px] top-4 shadow-[0_0_10px_rgba(0,210,255,0.6)]"></div>
               <h3 className="text-body-lg font-headline-md text-text-primary mb-2">Frontend Engineering</h3>
-              <p className="text-body-md font-body-md text-text-secondary">Creación de interfaces reactivas y fluidas utilizando <strong>React</strong> y <strong>Angular</strong>. Obsesionado con el rendimiento, la accesibilidad y la experiencia del usuario a nivel de pixel.</p>
+              <p className="text-body-md font-body-md text-text-secondary">Construcción de SPAs, sitios SSR y PWAs con <strong>React</strong>, <strong>TypeScript</strong>, <strong>Next.js</strong>, <strong>Astro</strong> y <strong>Tailwind CSS</strong>, priorizando rendimiento, diseño responsive y SEO técnico.</p>
             </div>
             <div className="border-l-2 border-secondary/30 pl-6 py-2 relative">
               <div className="absolute w-3 h-3 rounded-full bg-secondary -left-[7px] top-4 shadow-[0_0_10px_rgba(208,188,255,0.6)]"></div>
               <h3 className="text-body-lg font-headline-md text-text-primary mb-2">Backend Architecture</h3>
-              <p className="text-body-md font-body-md text-text-secondary">Diseño e implementación de APIs RESTful y microservicios con <strong>Node.js</strong> y frameworks modernos de <strong>PHP</strong>. Gestión de bases de datos relacionales y NoSQL.</p>
+              <p className="text-body-md font-body-md text-text-secondary">Diseño e implementación de APIs REST con <strong>PHP 8 (CodeIgniter 4)</strong> y <strong>Node.js / NestJS</strong> sobre bases relacionales (<strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>SQL Server</strong>), pagos idempotentes y pruebas con <strong>PHPUnit</strong>.</p>
             </div>
             <div className="border-l-2 border-surface-tint/30 pl-6 py-2 relative">
               <div className="absolute w-3 h-3 rounded-full bg-surface-tint -left-[7px] top-4 shadow-[0_0_10px_rgba(71,214,255,0.6)]"></div>
-              <h3 className="text-body-lg font-headline-md text-text-primary mb-2">Security & Performance</h3>
-              <p className="text-body-md font-body-md text-text-secondary">Implementación de estándares de seguridad (JWT, OAuth), optimización de consultas y despliegues automatizados (CI/CD) para garantizar la integridad y velocidad de las aplicaciones.</p>
+              <h3 className="text-body-lg font-headline-md text-text-primary mb-2">Security, DevOps &amp; CMS</h3>
+              <p className="text-body-md font-body-md text-text-secondary">Controles <strong>JWT / OAuth 2.0</strong>, <strong>RBAC</strong>, endurecimiento HTTP (<strong>CSP, HSTS, CORS</strong>), despliegues con <strong>Docker / Dokploy</strong> y portales <strong>WordPress / WooCommerce</strong> optimizados.</p>
             </div>
           </div>
         </div>

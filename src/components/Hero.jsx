@@ -84,7 +84,7 @@ export default function Hero() {
           Raúl Vigil <span className="text-surface-tint opacity-50 hidden md:inline">|</span> <br className="block" />Desarrollador Web Full Stack
         </h1>
         <p className="text-xl md:text-2xl text-on-surface-variant mb-10 max-w-3xl relative z-10 fade-in-up delay-100 leading-relaxed">
-          Transformo requerimientos de negocio en aplicaciones web robustas, seguras y de alto rendimiento. Especializado en React, Node.js y ecosistemas PHP modernos.
+          Transformo requerimientos de negocio en aplicaciones web en producción: interfaces en React, Next.js y Astro, APIs REST en PHP 8 (CodeIgniter 4) y Node.js, seguridad aplicativa y despliegue en Docker.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 relative z-10 fade-in-up delay-200">
@@ -92,7 +92,7 @@ export default function Hero() {
             <span className="material-symbols-outlined">code</span> Ver Proyectos
           </a>
           <a href="#contacto" className="btn-secondary px-8 py-4 rounded font-label-md text-label-md inline-flex items-center justify-center gap-2">
-            <span className="material-symbols-outlined">mail</span> Contratar Freelance
+            <span className="material-symbols-outlined">mail</span> Contactar
           </a>
         </div>
       </div>

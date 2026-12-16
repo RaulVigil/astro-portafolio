@@ -84,7 +84,7 @@ export default function Hero() {
           Raúl Vigil <span className="text-surface-tint opacity-50 hidden md:inline">|</span> <br className="block" />Desarrollador Web Full Stack
         </h1>
         <p className="text-xl md:text-2xl text-on-surface-variant mb-10 max-w-3xl relative z-10 fade-in-up delay-100 leading-relaxed">
-          Transformo requerimientos de negocio en aplicaciones web en producción: interfaces en React, Next.js y Astro, APIs REST en PHP 8 (CodeIgniter 4) y Node.js, seguridad aplicativa y despliegue en Docker.
+          Transformo requerimientos de negocio en aplicaciones web en producción: interfaces en React, Next.js y Astro, APIs REST en PHP (CodeIgniter/Laravel) y Node.js, seguridad aplicativa, rendimiento y despliegue en Docker.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 relative z-10 fade-in-up delay-200">

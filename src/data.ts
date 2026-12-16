@@ -5,8 +5,8 @@ import colitasDeAmor from './assets/projects/colitas-de-amor.png';
 
 export const siteConfig = {
   title: "Raúl Vigil | Desarrollador Web Full Stack",
-  description: "Raúl Vigil — Ingeniero en Sistemas y Desarrollador Web Full Stack en El Salvador. Especialista en React, TypeScript, Next.js, Astro, PHP 8 (CodeIgniter 4) y WordPress. Remoto (LatAm).",
-  keywords: "desarrollador web, full stack, react, typescript, next.js, astro, php, codeigniter 4, node.js, wordpress, docker, el salvador, remoto latam, portafolio",
+  description: "Raúl Vigil — Ingeniero en Sistemas y Desarrollador Web Full Stack en El Salvador. Especialista en React, TypeScript, Next.js, Astro, PHP (CodeIgniter/Laravel) y WordPress. Remoto (LatAm).",
+  keywords: "desarrollador web, full stack, react, typescript, next.js, astro, php, codeigniter, laravel, node.js, wordpress, docker, nginx, el salvador, remoto latam, portafolio",
   email: "rauleduardovigil@gmail.com",
   phone: "+503 75965375",
   twitter: "@raulvigil",
@@ -66,8 +66,8 @@ export const skills = [
     title: "Backend & APIs",
     icon: "dns",
     items: [
-      { name: "PHP 8", icon: "php" },
-      { name: "CodeIgniter 4", icon: "local_fire_department" },
+      { name: "PHP", icon: "php" },
+      { name: "CodeIgniter (3/4)", icon: "local_fire_department" },
       { name: "Laravel", icon: "deployed_code" },
       { name: "Node.js / NestJS", icon: "terminal" },
       { name: "APIs REST", icon: "api" },
@@ -93,9 +93,9 @@ export const skills = [
     items: [
       { name: "Docker", icon: "inventory_2" },
       { name: "Dokploy (VPS)", icon: "dns" },
+      { name: "Nginx", icon: "settings_ethernet" },
       { name: "Cloudflare (DNS, R2)", icon: "cloud" },
       { name: "GitHub Actions", icon: "play_circle" },
-      { name: "Vercel", icon: "public" },
       { name: "Git / GitHub", icon: "commit" },
     ],
   },
@@ -149,8 +149,8 @@ export const projects: ProjectItem[] = [
     id: "colitas-de-amor",
     title: "Colitas de Amor – Refugio de perros",
     shortDescription: "Sitio público y panel autónomo para refugio de ~50 perros: adopciones, apadrinamientos, donaciones, Resend y respaldos en Cloudflare R2.",
-    description: "Sitio del refugio Fundación Santiagueña Colitas de Amor (~50 perros) para adopciones, apadrinamientos, donaciones y voluntariado. Arquitectura Astro SSR con islas de React y panel administrativo autónomo, API REST en CodeIgniter 4/MySQL con JWT en cookie HttpOnly revocable por token_version, Resend y respaldos automatizados en Cloudflare R2 sobre Docker y Dokploy.",
-    tech: ["Astro SSR", "React", "CodeIgniter 4", "MySQL", "Docker", "Cloudflare R2"],
+    description: "Sitio del refugio Fundación Santiagueña Colitas de Amor (~50 perros) para adopciones, apadrinamientos, donaciones y voluntariado. Arquitectura Astro SSR con islas de React y panel administrativo autónomo, API REST en CodeIgniter/MySQL con JWT en cookie HttpOnly revocable por token_version, Resend y respaldos automatizados en Cloudflare R2 sobre Docker y Dokploy.",
+    tech: ["Astro SSR", "React", "CodeIgniter", "MySQL", "Docker", "Cloudflare R2"],
     accent: "surface-tint",
     imageKey: "colitas",
     image: colitasDeAmor.src,
@@ -163,8 +163,8 @@ export const projects: ProjectItem[] = [
     id: "finance-app",
     title: "FinanceApp",
     shortDescription: "App mobile-first de finanzas personales con transacciones SQL atómicas, deudas, tarjetas, JWT/Google OAuth y dashboard en Nivo.",
-    description: "Aplicación mobile-first de finanzas personales para gestionar transacciones, deudas, gastos fijos y tarjetas. API en CodeIgniter 4/MySQL con transacciones SQL atómicas para consistencia de saldos, autenticación JWT y Google OAuth, y frontend en React, Vite, MUI, Zustand y Nivo dockerizado.",
-    tech: ["React", "Vite", "MUI", "CodeIgniter 4", "MySQL", "Docker"],
+    description: "Aplicación mobile-first de finanzas personales para gestionar transacciones, deudas, gastos fijos y tarjetas. API en CodeIgniter/MySQL con transacciones SQL atómicas para consistencia de saldos, autenticación JWT y Google OAuth, y frontend en React, Vite, MUI, Zustand y Nivo dockerizado.",
+    tech: ["React", "Vite", "MUI", "CodeIgniter", "MySQL", "Docker"],
     accent: "primary",
     image: "https://res.cloudinary.com/djyulfuk6/image/upload/f_auto,q_auto/fl_preserve_transparency/v1772746522/vistaalvalle/Gemini_Generated_Image_qvqb16qvqb16qvqb_1_1_khygwg.jpg?_s=public-apps",
     link: "https://financeapp.raulo.dev/",
@@ -174,9 +174,9 @@ export const projects: ProjectItem[] = [
   {
     id: "veterinaria-mi-mejor-amigo",
     title: "Veterinaria Mi Mejor Amigo",
-    shortDescription: "Plataforma clínica en producción (~15 transacciones diarias): expedientes, mascotas, citas/cirugías, consultas con adjuntos y vacunas.",
-    description: "Sistema integral de gestión clínica veterinaria en producción (~15 transacciones de expedientes diarias) con SPA en React, Vite, Tailwind CSS, MUI, Nivo y Google OAuth conectada a API REST en CodeIgniter 4, MySQL y JWT para expedientes, citas/cirugías, consultas con adjuntos, tratamientos y gráficas.",
-    tech: ["React", "Vite", "Tailwind CSS", "MUI", "CodeIgniter 4", "MySQL", "JWT"],
+    shortDescription: "Plataforma clínica en producción (operación continua 2.5 años): expedientes, mascotas, citas/cirugías, consultas con adjuntos y vacunas.",
+    description: "Sistema integral de gestión clínica veterinaria en producción (operación continua 2.5 años) con SPA en React, Vite, Tailwind CSS, MUI, Nivo y Google OAuth conectada a API REST en CodeIgniter, MySQL y JWT para expedientes, citas/cirugías, consultas con adjuntos, tratamientos y gráficas.",
+    tech: ["React", "Vite", "Tailwind CSS", "MUI", "CodeIgniter", "MySQL", "JWT"],
     accent: "secondary",
     image: "https://res.cloudinary.com/djyulfuk6/image/upload/f_auto,q_auto/fl_preserve_transparency/v1772746176/vistaalvalle/sitio-veterinaria_raxygp.jpg?_s=public-apps",
     imageClass: "filter grayscale group-hover:grayscale-0",
@@ -213,8 +213,8 @@ export const projects: ProjectItem[] = [
   {
     id: "es-oferta-de-verdad",
     title: "¿Es oferta de verdad?",
-    shortDescription: "PWA offline-first que audita precios históricos en 16 tiendas salvadoreñas (2 capturas diarias con Sigstore) + asesor IA con Gemini.",
-    description: "PWA offline-first que audita precios históricos en 16 tiendas salvadoreñas mediante 2 capturas diarias en Python vía GitHub Actions (firmadas con Sigstore) e incluye asesor de compras con Gemini API en función serverless de Vercel mediante function calling y cuota HMAC-SHA256/BYOK.",
+    shortDescription: "PWA offline-first que monitorea precios públicos en 16 tiendas salvadoreñas (2 actualizaciones diarias con Sigstore) + asesor IA con Gemini.",
+    description: "PWA offline-first que monitorea precios públicos en 16 tiendas salvadoreñas mediante 2 actualizaciones diarias en Python vía GitHub Actions (firmadas con Sigstore) e incluye asesor de compras con Gemini API en función serverless de Vercel mediante function calling y cuota HMAC-SHA256/BYOK.",
     tech: ["Python", "PWA", "GitHub Actions", "Vercel Serverless", "Gemini API"],
     accent: "secondary",
     imageKey: "oferta",
@@ -232,19 +232,19 @@ export const experience = [
     company: "Web Informática S.A. de C.V.",
     role: "Desarrollador Web Full Stack",
     period: "Enero 2023 – Actual",
-    description: "Diseño y desarrollo de plataformas transaccionales (congresos, sorteos y tickets) y paneles en React y PHP 8 / CodeIgniter 4 (4 roles, pagos idempotentes y 107 pruebas automatizadas en PHPUnit). Implementación de seguridad aplicativa (JWT/OAuth 2.0, RBAC, reCAPTCHA v2, rate limiting detrás de Cloudflare y triggers SQL), motor IA con Gemini API, portales WordPress/WooCommerce/Shopify (42+ artículos bilingües con Yoast SEO) y remediación de 11+ hallazgos de auditoría (IDOR, CSP activo, HSTS, limpieza CORS y mu-plugins)."
+    description: "Diseño y desarrollo de plataformas transaccionales (congresos, sorteos y tickets) en React y PHP/CodeIgniter (4 roles, pagos idempotentes, 107 pruebas PHPUnit, caché versionado SHA-256, exportaciones asíncronas, caché HTTP ETag/immutable y compresión Gzip en Nginx). Seguridad aplicativa (JWT/OAuth 2.0, RBAC, reCAPTCHA v2, rate limiting detrás de Cloudflare, triggers SQL), motor IA con Gemini API, portales WordPress/Shopify (42+ artículos SEO) y remediación de 11+ hallazgos de auditoría externa de ciberseguridad (IDOR, CSP activo, HSTS, CORS y mu-plugins)."
   },
   {
     company: "Fundación Santiagueña Colitas de Amor",
     role: "Desarrollador Full Stack (Voluntario)",
     period: "Noviembre 2026 – Actual",
-    description: "Diseño, desarrollo y despliegue del sitio público y panel administrativo autónomo del refugio (~50 perros). Arquitectura híbrida con Astro SSR + islas de React, API en CodeIgniter 4/MySQL en dominio único, JWT en cookies HttpOnly revocables por token_version, Resend y respaldos automatizados en Cloudflare R2 sobre Docker y Dokploy."
+    description: "Diseño, desarrollo y despliegue del sitio público y panel administrativo autónomo del refugio (~50 perros). Arquitectura híbrida con Astro SSR + islas de React, API en CodeIgniter/MySQL en dominio único, JWT en cookies HttpOnly revocables por token_version, Resend y respaldos automatizados en Cloudflare R2 sobre Docker y Dokploy."
   },
   {
     company: "Veterinaria Mi Mejor Amigo",
     role: "Desarrollador Full Stack Freelance",
     period: "Marzo 2024 – Octubre 2026",
-    description: "Levantamiento, desarrollo y evolución en producción de plataforma clínica (~15 transacciones de expedientes diarias) para mascotas, propietarios, citas/cirugías, consultas con adjuntos, tratamientos y vacunas, con SPA en React, Vite, Tailwind CSS, MUI, Nivo y Google OAuth conectada a API en CodeIgniter 4, MySQL y JWT."
+    description: "Levantamiento, desarrollo y evolución en producción de plataforma clínica (operación continua 2.5 años) para mascotas, propietarios, citas/cirugías, consultas con adjuntos, tratamientos y vacunas, con SPA en React, Vite, Tailwind CSS, MUI, Nivo y Google OAuth conectada a API en CodeIgniter, MySQL y JWT."
   },
   {
     company: "Residencial Vista al Valle",
@@ -257,7 +257,7 @@ export const experience = [
 export const about = {
   title: "Sobre mí",
   paragraphs: [
-    "Soy Ingeniero en Sistemas Informáticos y Desarrollador Full Stack con 3+ años de experiencia construyendo aplicaciones web en producción de punta a punta: interfaces SPA en React/TypeScript, APIs REST en PHP 8 (CodeIgniter 4) y Node.js, bases de datos relacionales, seguridad aplicativa, pruebas automatizadas y despliegue con Docker.",
+    "Soy Ingeniero en Sistemas Informáticos y Desarrollador Full Stack con 3+ años de experiencia construyendo aplicaciones web en producción de punta a punta: interfaces SPA en React/TypeScript, APIs REST en PHP (CodeIgniter/Laravel) y Node.js, bases de datos relacionales, seguridad aplicativa, rendimiento, pruebas automatizadas y despliegue con Docker.",
     "Trabajo el ciclo completo del producto: levantamiento técnico, arquitectura de API y base de datos, frontend moderno (React, Next.js, Astro), endurecimiento HTTP (CSP, HSTS, RBAC), portales WordPress/WooCommerce optimizados para SEO y documentación técnica para operación continua."
   ],
   traits: ["Sistemas en producción", "Seguridad aplicativa", "Código verificable", "Documentación técnica"],

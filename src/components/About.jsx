@@ -27,7 +27,7 @@ export default function About({ photo }) {
             <div className="border-l-2 border-secondary/30 pl-6 py-2 relative">
               <div className="absolute w-3 h-3 rounded-full bg-secondary -left-[7px] top-4 shadow-[0_0_10px_rgba(208,188,255,0.6)]"></div>
               <h3 className="text-body-lg font-headline-md text-text-primary mb-2">Backend Architecture</h3>
-              <p className="text-body-md font-body-md text-text-secondary">Diseño e implementación de APIs REST con <strong>PHP 8 (CodeIgniter 4)</strong> y <strong>Node.js / NestJS</strong> sobre bases relacionales (<strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>SQL Server</strong>), pagos idempotentes y pruebas con <strong>PHPUnit</strong>.</p>
+              <p className="text-body-md font-body-md text-text-secondary">Diseño e implementación de APIs REST con <strong>PHP (CodeIgniter / Laravel)</strong> y <strong>Node.js / NestJS</strong> sobre bases relacionales (<strong>MySQL</strong>, <strong>PostgreSQL</strong>, <strong>SQL Server</strong>), pagos idempotentes, caché y pruebas con <strong>PHPUnit</strong>.</p>
             </div>
             <div className="border-l-2 border-surface-tint/30 pl-6 py-2 relative">
               <div className="absolute w-3 h-3 rounded-full bg-surface-tint -left-[7px] top-4 shadow-[0_0_10px_rgba(71,214,255,0.6)]"></div>
